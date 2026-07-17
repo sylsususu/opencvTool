@@ -1,0 +1,39 @@
+# Visual Studio user/cache files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.log
+*.tlog/
+
+# Generated Qt/MSBuild intermediates
+cvTools/x64/
+
+# Local OpenCV SDK/package. Keep it outside GitHub or install separately.
+include/opencv*/
+
+# Generated image-processing outputs and sample TIFF data
+cvTools/*.tif
+cvTools/*.tiff
+cvTools/image/db/*.tif
+cvTools/image/db/*.tiff
+
+# Local screenshots from verification
+cvTools_runtime_screenshot*.png
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.vscode/
